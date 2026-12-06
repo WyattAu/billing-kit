@@ -1,0 +1,14 @@
+# billing-kit
+
+> Billing primitives: Price with tax/discount, re-exporting decimal-money CurrencyAmount. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [billing-kit](https://docs.rs/billing-kit): v0.2.1, Billing primitives: Price with tax/discount, re-exporting decimal-money CurrencyAmount
+
+## Docs
+
+- [billing-kit site](https://billing-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/billing-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
