@@ -123,6 +123,26 @@ mod tests {
     const SECRET: &str = "whsec_test_123";
     const BODY: &[u8] = br#"{"status":"paid","amount":1250}"#;
 
+    /// Whole Unix seconds for "now" in tests: chrono by default, jiff
+    /// under the `jiff` feature (dual run, CHRONO-JIFF-DUALRUN.md).
+    fn now_ts() -> i64 {
+        #[cfg(feature = "jiff")]
+        {
+            // chrono `timestamp()` floors; jiff `as_second()` truncates
+            // toward zero, so divide the exact instant with div_euclid.
+            i64::try_from(
+                jiff::Timestamp::now()
+                    .as_nanosecond()
+                    .div_euclid(1_000_000_000),
+            )
+            .unwrap_or(i64::MAX)
+        }
+        #[cfg(not(feature = "jiff"))]
+        {
+            chrono::Utc::now().timestamp()
+        }
+    }
+
     #[test]
     fn fena_valid_and_invalid() {
         let sig = hmac_sha256_hex(SECRET.as_bytes(), BODY).unwrap();
@@ -140,7 +160,7 @@ mod tests {
 
     #[test]
     fn wallid_valid_within_replay_window() {
-        let ts = chrono::Utc::now().timestamp().to_string();
+        let ts = now_ts().to_string();
         let sig = format!(
             "sha256={}",
             hmac_sha256_hex(
@@ -149,21 +169,12 @@ mod tests {
             )
             .unwrap()
         );
-        assert!(
-            verify_wallid(
-                Some(&ts),
-                Some(&sig),
-                BODY,
-                SECRET,
-                chrono::Utc::now().timestamp()
-            )
-            .is_ok()
-        );
+        assert!(verify_wallid(Some(&ts), Some(&sig), BODY, SECRET, now_ts()).is_ok());
     }
 
     #[test]
     fn wallid_replays_rejected() {
-        let ts = (chrono::Utc::now().timestamp() - 400).to_string();
+        let ts = (now_ts() - 400).to_string();
         let sig = format!(
             "sha256={}",
             hmac_sha256_hex(
@@ -172,37 +183,19 @@ mod tests {
             )
             .unwrap()
         );
-        assert!(
-            verify_wallid(
-                Some(&ts),
-                Some(&sig),
-                BODY,
-                SECRET,
-                chrono::Utc::now().timestamp()
-            )
-            .is_err()
-        );
+        assert!(verify_wallid(Some(&ts), Some(&sig), BODY, SECRET, now_ts()).is_err());
     }
 
     #[test]
     fn wallid_empty_secret_fails_closed() {
-        let ts = chrono::Utc::now().timestamp().to_string();
+        let ts = now_ts().to_string();
         let sig = format!(
             "sha256={}",
             hmac_sha256_hex(b"", [ts.as_bytes(), b".", BODY].concat().as_slice()).unwrap()
         );
         // Empty secret still computes a signature; the CALLER must reject an
         // empty configured secret before invoking (fail-closed is upstream).
-        assert!(
-            verify_wallid(
-                Some(&ts),
-                Some(&sig),
-                BODY,
-                "",
-                chrono::Utc::now().timestamp()
-            )
-            .is_ok()
-        );
+        assert!(verify_wallid(Some(&ts), Some(&sig), BODY, "", now_ts()).is_ok());
     }
 
     #[test]
@@ -224,5 +217,64 @@ mod tests {
         assert!(constant_time_eq(b"abc", b"abc"));
         assert!(!constant_time_eq(b"abc", b"abd"));
         assert!(!constant_time_eq(b"abc", b"ab"));
+    }
+
+    /// Dual-run evidence: the jiff clock read must agree with chrono
+    /// wherever both libraries represent the instant.
+    #[cfg(feature = "jiff")]
+    #[test]
+    fn chrono_jiff_clock_differential() {
+        fn chrono_seconds(secs: i64, nanos: u32) -> Option<i64> {
+            chrono::DateTime::from_timestamp(secs, nanos).map(|t| t.timestamp())
+        }
+        fn jiff_seconds(secs: i64, nanos: i32) -> Option<i64> {
+            let ts = jiff::Timestamp::new(secs, nanos).ok()?;
+            i64::try_from(ts.as_nanosecond().div_euclid(1_000_000_000)).ok()
+        }
+
+        #[allow(clippy::cast_possible_truncation, clippy::cast_possible_wrap)]
+        let corpus = {
+            let mut out = vec![
+                (0, 0),
+                (0, 1),
+                (0, 999_999_999),
+                (-1, 0),
+                (-1, 1),
+                (-1, 999_999_999),
+                (951_782_400, 0),             // 2000-02-29
+                (1_709_164_800, 0),           // 2024-02-29
+                (1_704_067_199, 999_999_999), // month end
+                (1_735_689_599, 0),           // year end
+                (253_402_300_799, 0),         // jiff upper extreme
+                (-253_402_300_800, 0),        // jiff lower extreme
+                (i64::MAX, 0),
+                (i64::MIN, 0),
+            ];
+            let mut x: u64 = 0x9e37_79b9_7f4a_7c15;
+            for _ in 0..256 {
+                x ^= x << 13;
+                x ^= x >> 7;
+                x ^= x << 17;
+                let secs = (x % 500_000_000_000) as i64 - 250_000_000_000;
+                let nanos = (x >> 40) as u32 % 1_000_000_000;
+                out.push((secs, nanos));
+            }
+            out
+        };
+
+        let mut mismatches = 0_u32;
+        let mut classified_out_of_range = 0_u32;
+        for (secs, nanos) in corpus {
+            let c = chrono_seconds(secs, nanos);
+            let j = jiff_seconds(secs, i32::try_from(nanos).unwrap_or(999_999_999));
+            match (c, j) {
+                (Some(c), Some(j)) if c != j => mismatches += 1,
+                (Some(_), None) => classified_out_of_range += 1,
+                _ => {}
+            }
+        }
+        assert_eq!(mismatches, 0, "jiff must match chrono inside its range");
+        assert!(classified_out_of_range > 0);
+        assert!((now_ts() - chrono::Utc::now().timestamp()).abs() <= 1);
     }
 }

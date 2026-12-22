@@ -24,9 +24,13 @@ thiserror = "2"
 [features]
 default = ["serde"]
 serde = ["dep:serde", "dep:serde_json", "rust_decimal/serde"]
+# Dual-run switch for the test clock (CHRONO-JIFF-DUALRUN.md). jiff is a
+# dev-dependency only; this feature selects which engine the tests read.
+jiff = []
 
 [dev-dependencies]
 chrono = "0.4"
+jiff = "1.1"
 rust_decimal_macros = "1"
 
 [lints.rust]
