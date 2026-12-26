@@ -1,0 +1,252 @@
+{
+  "data": {
+    "collected_at": "2026-12-26T21:07:00Z",
+    "commit": "9acbe7f",
+    "families": {
+      "bench": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/billing-kit/target/criterion",
+          "source": "target/criterion (existing bench output)",
+          "status": "no-benches"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.bench",
+        "updated_at": "2026-12-26T21:07:00Z",
+        "ver": 1
+      },
+      "cargo": {
+        "data": {
+          "crate": "billing-kit",
+          "downloads": 912,
+          "downloads_recent": 880,
+          "source": "https://crates.io/crates/billing-kit",
+          "status": "ok",
+          "version_local": "0.2.1",
+          "version_published": "0.2.1",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-26T21:06:55Z",
+        "ver": 1
+      },
+      "ci": {
+        "data": {
+          "last_failure": {
+            "at": "2026-12-25T07:37:15Z",
+            "workflow": "CI"
+          },
+          "pass_rate": 0.636,
+          "repo": "WyattAu/billing-kit",
+          "runs_completed": 22,
+          "runs_success": 14,
+          "source": "https://github.com/WyattAu/billing-kit/actions",
+          "status": "ok",
+          "window_days": 30
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-26T21:06:57Z",
+        "ver": 1
+      },
+      "code": {
+        "data": {
+          "edition": "2024",
+          "features": 3,
+          "files": 6,
+          "lines": 738,
+          "msrv": "1.85",
+          "source": "source scan + Cargo.toml",
+          "status": "ok",
+          "unsafe_blocks": 1,
+          "unwrap_expect": 25
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.code",
+        "updated_at": "2026-12-26T21:06:59Z",
+        "ver": 1
+      },
+      "competitors": {
+        "data": {
+          "rows": [
+            {
+              "crate": "billing-kit",
+              "direct_deps": 8,
+              "downloads": 912,
+              "github": "WyattAu/billing-kit",
+              "license": "MIT",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 5,
+              "stars": 0,
+              "version": "0.2.1",
+              "wasm_support": false
+            }
+          ],
+          "set": [],
+          "source": "crates.io API + GitHub API + raw manifests",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.competitors",
+        "updated_at": "2026-12-26T21:07:00Z",
+        "ver": 1
+      },
+      "docs": {
+        "data": {
+          "by_kind": {},
+          "by_status": {},
+          "registered": 0,
+          "source": "front matter scan (doc-format v1)",
+          "status": "ok",
+          "unregistered": 8
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.docs",
+        "updated_at": "2026-12-26T21:07:00Z",
+        "ver": 1
+      },
+      "git": {
+        "data": {
+          "commits_90d": 23,
+          "contributors": 4,
+          "last_commit_age_days": 2,
+          "source": "git log/shortlog/tag",
+          "status": "ok",
+          "tags": 3
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.git",
+        "updated_at": "2026-12-26T21:07:00Z",
+        "ver": 1
+      },
+      "graph": {
+        "data": {
+          "deps_direct": 11,
+          "duplicate_crates": 5,
+          "duplicates": [
+            {
+              "crate": "getrandom",
+              "versions": 2
+            },
+            {
+              "crate": "rand",
+              "versions": 2
+            },
+            {
+              "crate": "rand_chacha",
+              "versions": 2
+            },
+            {
+              "crate": "rand_core",
+              "versions": 2
+            },
+            {
+              "crate": "syn",
+              "versions": 2
+            }
+          ],
+          "lock_packages": 96,
+          "source": "Cargo.lock",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.graph",
+        "updated_at": "2026-12-26T21:07:00Z",
+        "ver": 1
+      },
+      "platform": {
+        "data": {
+          "async_runtime": "sync",
+          "ci_os_runners": 0,
+          "crate_type": [
+            "lib"
+          ],
+          "edition": "2024",
+          "msrv": "1.85",
+          "no_std": false,
+          "source": "Cargo.toml + source scan + CI config",
+          "status": "ok",
+          "wasm_ci_tested": false
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.platform",
+        "updated_at": "2026-12-26T21:06:59Z",
+        "ver": 1
+      },
+      "security": {
+        "data": {
+          "advisories": [],
+          "advisories_open": 0,
+          "source": "cargo audit (billing-kit)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-26T21:06:59Z",
+        "ver": 1
+      },
+      "size": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/billing-kit/target/release",
+          "status": "not-built"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.size",
+        "updated_at": "2026-12-26T21:07:00Z",
+        "ver": 1
+      }
+    },
+    "history": {},
+    "metrics": [
+      {
+        "label": "measured",
+        "name": "cargo.version.published",
+        "source": "https://crates.io/crates/billing-kit",
+        "unit": "text",
+        "value": "0.2.1"
+      },
+      {
+        "label": "measured",
+        "name": "cargo.downloads",
+        "source": "https://crates.io/crates/billing-kit",
+        "unit": "count",
+        "value": 912
+      },
+      {
+        "label": "measured",
+        "name": "workspace.crate_count",
+        "source": "cargo metadata",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "ci.pass_rate.30d",
+        "source": "https://github.com/WyattAu/billing-kit/actions",
+        "unit": "ratio",
+        "value": 0.636
+      },
+      {
+        "label": "measured",
+        "name": "ci.runs_completed.30d",
+        "source": "https://github.com/WyattAu/billing-kit/actions",
+        "unit": "count",
+        "value": 22
+      },
+      {
+        "label": "measured",
+        "name": "security.advisories.open",
+        "source": "cargo audit",
+        "unit": "count",
+        "value": 0
+      }
+    ],
+    "repo": "billing-kit",
+    "repo_slug": "WyattAu/billing-kit"
+  },
+  "fmt": "estate.data",
+  "kind": "estate.metrics.snapshot",
+  "updated_at": "2026-12-26T21:07:00Z",
+  "ver": 1
+}
