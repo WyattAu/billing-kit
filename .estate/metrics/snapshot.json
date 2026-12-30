@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-30T05:06:46Z",
-    "commit": "ab46b43",
+    "collected_at": "2026-12-30T18:49:46Z",
+    "commit": "4b84c18",
     "families": {
       "bench": {
         "data": {
@@ -11,14 +11,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-30T05:06:44Z",
+        "updated_at": "2026-12-30T18:49:45Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "billing-kit",
-          "downloads": 968,
-          "downloads_recent": 936,
+          "downloads": 970,
+          "downloads_recent": 938,
           "source": "https://crates.io/crates/billing-kit",
           "status": "ok",
           "version_local": "0.2.1",
@@ -27,7 +27,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-30T05:06:38Z",
+        "updated_at": "2026-12-30T18:49:40Z",
         "ver": 1
       },
       "ci": {
@@ -36,17 +36,17 @@
             "at": "2026-12-27T07:15:02Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.565,
+          "pass_rate": 0.524,
           "repo": "WyattAu/billing-kit",
-          "runs_completed": 23,
-          "runs_success": 13,
+          "runs_completed": 21,
+          "runs_success": 11,
           "source": "https://github.com/WyattAu/billing-kit/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-30T05:06:40Z",
+        "updated_at": "2026-12-30T18:49:42Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-30T05:06:42Z",
+        "updated_at": "2026-12-30T18:49:43Z",
         "ver": 1
       },
       "competitors": {
@@ -72,7 +72,7 @@
             {
               "crate": "billing-kit",
               "direct_deps": 8,
-              "downloads": 968,
+              "downloads": 970,
               "github": "WyattAu/billing-kit",
               "license": "MIT",
               "msrv": "n/a",
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-30T05:06:44Z",
+        "updated_at": "2026-12-30T18:49:45Z",
         "ver": 1
       },
       "docs": {
@@ -103,21 +103,21 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-30T05:06:44Z",
+        "updated_at": "2026-12-30T18:49:45Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 26,
+          "commits_90d": 27,
           "contributors": 4,
-          "last_commit_age_days": 1,
+          "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
           "status": "ok",
           "tags": 3
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-30T05:06:44Z",
+        "updated_at": "2026-12-30T18:49:45Z",
         "ver": 1
       },
       "graph": {
@@ -152,7 +152,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-30T05:06:44Z",
+        "updated_at": "2026-12-30T18:49:45Z",
         "ver": 1
       },
       "platform": {
@@ -171,7 +171,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-30T05:06:42Z",
+        "updated_at": "2026-12-30T18:49:43Z",
         "ver": 1
       },
       "progress": {
@@ -187,7 +187,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-30T05:06:44Z",
+        "updated_at": "2026-12-30T18:49:45Z",
         "ver": 1
       },
       "secrets": {
@@ -199,7 +199,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-30T05:06:45Z",
+        "updated_at": "2026-12-30T18:49:45Z",
         "ver": 1
       },
       "security": {
@@ -213,7 +213,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-30T05:06:42Z",
+        "updated_at": "2026-12-30T18:49:43Z",
         "ver": 1
       },
       "size": {
@@ -223,7 +223,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-30T05:06:44Z",
+        "updated_at": "2026-12-30T18:49:45Z",
         "ver": 1
       }
     },
@@ -312,7 +312,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/billing-kit",
         "unit": "count",
-        "value": 968
+        "value": 970
       },
       {
         "label": "measured",
@@ -326,14 +326,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/billing-kit/actions",
         "unit": "ratio",
-        "value": 0.565
+        "value": 0.524
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/billing-kit/actions",
         "unit": "count",
-        "value": 23
+        "value": 21
       },
       {
         "label": "measured",
@@ -446,6 +446,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-30T05:06:46Z",
+  "updated_at": "2026-12-30T18:49:46Z",
   "ver": 1
 }

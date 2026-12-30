@@ -20,10 +20,10 @@ Billing primitives on top of [`decimal-money`](https://github.com/WyattAu/money)
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.2.1</td><td></td></tr>
-<tr><td>downloads</td><td>968</td><td><sub>↑</sub></td></tr>
+<tr><td>downloads</td><td>970</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>56.5 %</td><td><sub>↓</sub></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>23</td><td><sub>↑</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>52.4 %</td><td><sub>↓</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>21</td><td><sub>↑</sub></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>advisories vulns</td><td>0</td><td></td></tr>
 <tr><td>advisories warnings</td><td>1</td><td></td></tr>
@@ -57,7 +57,7 @@ Billing primitives on top of [`decimal-money`](https://github.com/WyattAu/money)
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| billing-kit | 0.2.1 | 968 | 0 | 5 | n/a | 8 | false | false |
+| billing-kit | 0.2.1 | 970 | 0 | 5 | n/a | 8 | false | false |
 </details>
 
 ```mermaid
@@ -82,7 +82,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| billing-kit | 0.2.1 | 968 | 0 | 5 | n/a | 8 | false | false |
+| billing-kit | 0.2.1 | 970 | 0 | 5 | n/a | 8 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
