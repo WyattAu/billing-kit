@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-30T18:49:46Z",
-    "commit": "4b84c18",
+    "collected_at": "2026-12-31T05:04:27Z",
+    "commit": "d19d841",
     "families": {
       "bench": {
         "data": {
@@ -11,7 +11,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-30T18:49:45Z",
+        "updated_at": "2026-12-31T05:04:25Z",
         "ver": 1
       },
       "cargo": {
@@ -27,18 +27,18 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-30T18:49:40Z",
+        "updated_at": "2026-12-31T05:04:20Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-27T07:15:02Z",
+            "at": "2026-12-30T18:51:45Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.524,
+          "pass_rate": 0.5,
           "repo": "WyattAu/billing-kit",
-          "runs_completed": 21,
+          "runs_completed": 22,
           "runs_success": 11,
           "source": "https://github.com/WyattAu/billing-kit/actions",
           "status": "ok",
@@ -46,7 +46,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-30T18:49:42Z",
+        "updated_at": "2026-12-31T05:04:22Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-30T18:49:43Z",
+        "updated_at": "2026-12-31T05:04:24Z",
         "ver": 1
       },
       "competitors": {
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-30T18:49:45Z",
+        "updated_at": "2026-12-31T05:04:25Z",
         "ver": 1
       },
       "docs": {
@@ -103,12 +103,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-30T18:49:45Z",
+        "updated_at": "2026-12-31T05:04:25Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 27,
+          "commits_90d": 28,
           "contributors": 4,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -117,7 +117,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-30T18:49:45Z",
+        "updated_at": "2026-12-31T05:04:25Z",
         "ver": 1
       },
       "graph": {
@@ -152,7 +152,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-30T18:49:45Z",
+        "updated_at": "2026-12-31T05:04:25Z",
         "ver": 1
       },
       "platform": {
@@ -171,7 +171,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-30T18:49:43Z",
+        "updated_at": "2026-12-31T05:04:24Z",
         "ver": 1
       },
       "progress": {
@@ -187,7 +187,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-30T18:49:45Z",
+        "updated_at": "2026-12-31T05:04:26Z",
         "ver": 1
       },
       "secrets": {
@@ -199,7 +199,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-30T18:49:45Z",
+        "updated_at": "2026-12-31T05:04:26Z",
         "ver": 1
       },
       "security": {
@@ -213,7 +213,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-30T18:49:43Z",
+        "updated_at": "2026-12-31T05:04:24Z",
         "ver": 1
       },
       "size": {
@@ -223,7 +223,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-30T18:49:45Z",
+        "updated_at": "2026-12-31T05:04:25Z",
         "ver": 1
       }
     },
@@ -240,6 +240,10 @@
         {
           "ts": "2026-12-28T05:03:33Z",
           "value": 925.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 970.0
         }
       ],
       "ci.pass_rate.30d": [
@@ -254,6 +258,10 @@
         {
           "ts": "2026-12-28T05:03:33Z",
           "value": 0.583
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 0.524
         }
       ],
       "ci.runs_completed.30d": [
@@ -268,6 +276,110 @@
         {
           "ts": "2026-12-28T05:03:33Z",
           "value": 24.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 21.0
+        }
+      ],
+      "code.files": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 6.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 6.0
+        }
+      ],
+      "code.lines": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 738.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 738.0
+        }
+      ],
+      "code.unsafe_blocks": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 1.0
+        }
+      ],
+      "code.unwraps": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 25.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 25.0
+        }
+      ],
+      "graph.deps_direct": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 11.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 11.0
+        }
+      ],
+      "graph.duplicate_crates": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 5.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 5.0
+        }
+      ],
+      "graph.lock_packages": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 96.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 96.0
+        }
+      ],
+      "progress.fixme": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 0.0
+        }
+      ],
+      "progress.open_issues": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 5.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 5.0
+        }
+      ],
+      "progress.todo": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 0.0
         }
       ],
       "security.advisories.open": [
@@ -282,6 +394,20 @@
         {
           "ts": "2026-12-28T05:03:33Z",
           "value": 0.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 0.0
+        }
+      ],
+      "security.secrets_found": [
+        {
+          "ts": "2026-12-28T05:03:33Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
+          "value": 0.0
         }
       ],
       "workspace.crate_count": [
@@ -295,6 +421,10 @@
         },
         {
           "ts": "2026-12-28T05:03:33Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-30T18:49:46Z",
           "value": 1.0
         }
       ]
@@ -326,14 +456,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/billing-kit/actions",
         "unit": "ratio",
-        "value": 0.524
+        "value": 0.5
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/billing-kit/actions",
         "unit": "count",
-        "value": 21
+        "value": 22
       },
       {
         "label": "measured",
@@ -446,6 +576,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-30T18:49:46Z",
+  "updated_at": "2026-12-31T05:04:27Z",
   "ver": 1
 }
