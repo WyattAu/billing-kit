@@ -66,3 +66,13 @@ seconds after floor division.
   feature toggle and read jiff unconditionally. If the ADR is no-go, delete
   the jiff dev-dependency and feature instead. The chrono path is not
   deleted in this lane.
+
+## Deletion executed (2026-12-31, lane J4)
+
+The chrono dev-dependency, the chrono arm of `now_ts`, the `jiff` feature
+toggle, and the `chrono_jiff_clock_differential` harness are removed. Tests
+read jiff unconditionally. The classified deltas above stand: 0 value
+mismatches inside jiff's range; instants outside jiff's year +-9999 window
+remain reject-by-jiff (counted, never silently dropped). chrono's range
+advantage (~year +-262143) is unused by this crate; no caller regressed.
+RUSTSEC-2026-0543 (chrono unmaintained) clears with the dependency edge.
